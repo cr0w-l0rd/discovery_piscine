@@ -2,16 +2,62 @@
 <html>
 	<head>
 		<title>Basics</title>
+		<style>
+			body
+			{
+				background-color: pink;
+			}
+
+			.container
+			{
+				display: flex;
+				justify-content: center;
+			}
+
+			.shop
+			{
+				display: flex;
+				flex-direction: column;
+			}
+
+			.shop img
+			{
+				width: 100%;
+				height: 200px;
+				object-fit: cover; /* cover - preserve aspect ratio, img fill d contnr. cut overflowed content if need */
+			}
+
+			.shop a
+			{
+				text-align: center;
+			}
+
+			.footer
+			{
+				text-align: right;
+				font-style: italic;
+				font-family: monospace;
+			}
+		</style>
 	</head>
-	<body style="background-color: pink;">
-		<h1 style="text-align: center;color: white;">Hello Chat!! :3</h1>
-		<a href="https://www.fangamer.com/?srsltid=AfmBOooX78_yk7pjZiFdOuPpGBegOuhR4piBVf7aDBgSoJShjQQyruAc">
-			<img src="https://external-preview.redd.it/fangamer-black-friday-sale-has-started-free-shipping-along-v0-3fMFmu3ksXlHCkSWofvnq8ybn7lCXc-RoB_VtS_SRGQ.png?auto=webp&s=1344e9c2785bc1f1a2bcb4eb18a9b6b5ab5e030b" alt="Fangamer" width="49%">
-		</a>
-		<a href="https://www.ssense.com/en-id">
-			<img src="https://www.thefashionlaw.com/wp-content/uploads/2025/09/62d89ff95ba814680696125a_wedge-ssense-mtl-campaign.jpg" alt="SSENSE" width="49%">
-		</a>
-		<hr style="width:100%; color:black;">
-		<h3 style="text-align: right; font-style: italic; font-family:monospace">© maelisa- 2026</h3>
+
+	<body>
+		<h1 style="text-align: center; color: white;">-so bigger!-</h1>
+
+		<div class="container">
+			<div class="shop">
+				<img src="https://external-preview.redd.it/fangamer-black-friday-sale-has-started-free-shipping-along-v0-3fMFmu3ksXlHCkSWofvnq8ybn7lCXc-RoB_VtS_SRGQ.png?auto=webp&s=1344e9c2785bc1f1a2bcb4eb18a9b6b5ab5e030b" alt="Fangamer">
+				<a href="https://www.fangamer.com/">Fangamer</a>
+			</div>
+
+			<div class="shop">
+				<img src="https://www.thefashionlaw.com/wp-content/uploads/2025/09/62d89ff95ba814680696125a_wedge-ssense-mtl-campaign.jpg" alt="SSENSE">
+				<a href="https://www.ssense.com/en-id">SSENSE</a>
+			</div>
+		</div>
+
+		<hr>
+
+		<h3 class="footer">© maelisa- 2026</h3>
 	</body>
 </html>

@@ -1,0 +1,15 @@
+table
+	{
+		border: 1px solid black;
+		border-collapse: collapse;
+		width: 100%;
+	}
+	/* th : table header, tr : table row */
+	th
+	{
+		border: 1px solid black;
+		padding: 75% 0; /*updown, leftright*/
+		width: 50%;
+		text-align: left;
+		font-family: Arial;
+	}
